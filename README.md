@@ -6,7 +6,7 @@ https://elmas3.github.io/mao-seminar/
 #メンバー
 エルマス
 魔王教授
-わかば
+わかば 
 
 # ディレクトリ構成
 ```
